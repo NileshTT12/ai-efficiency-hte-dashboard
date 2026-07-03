@@ -1,0 +1,66 @@
+Week Starting,HTE Name,Account Name,Task Type,AI Tool Used,Estimated Manual Time (Mins),Total Time Spent (Mins),Estimated Time Saved (Mins),Efficiency Gain (%),Comments 
+2026-04-19,Vikram Sisodia,WELLS FARGO,Problem Management,TAC Co-pilot,180,60,120,0.6666666666666666,"1) Opened Backlog via Portfolio in Quicker
+2) Reviewd 7 cases falgged from Today Tab with categories:
+ a) Send Update to Customer
+ b) Update High Risk Cases
+3) Drafted THE notes using COPILOT for these SRs with clear instructions to HTTS/John Watson/Sherlock.
+Sample SRs: 700613227, 700669676, 700644996"
+2026-04-19,Vikram Sisodia,WELLS FARGO,HTE recommendations/Training,Circuit,300,180,120,0.4,Worked on a Cisco IQ presentation for Demo and tool walkthrough to our local teams here at BLR. The tool was able to switch between Dark and Light themes along with integrating the contents from PPT/PDF available on existing IQ Sharepoint resources page.
+2026-04-19,Vikram Sisodia,WELLS FARGO,Technical Execution/Research,Webex Assistant Tool,30,10,20,0.6666666666666666,Summarised the call with Account stakeholders for top RMA PID evaluation using Automation integrated with Webex to come up with executable action items from the meeting and define ownership for myself.
+2026-04-19,Vikram Sisodia,WELLS FARGO,Technical Execution/Research,TAC Co-pilot,2400,3600,-1200,-0.5,"The intention was to analyse the HW failure rates for TOP 5 platforms for last 12 months as customer is upset from high HW failure rates. This task requires multiple sources to pull data for analysis(RMA, CsOne, BORG, Device Logs). After multiple promisses by AI on revised ETA to comeback with detailed trends there were only disappointments so I ended up wasting my weeks for some good outcomes and had to finish this manually."
+2026-04-20,Karthik Manjunath,National Stock Exchange,Technical Execution/Research,TAC Co-pilot,50,45,5,0.1,"Used TAC Co-pilot to quickly analyze the case history and identify key technical issues.
+This helped me create a clear action plan while saving time on manual review."
+2026-04-27,Karthik Manjunath,Bank Of America,Technical Execution/Research,Circuit,45,40,5,0.1111111111111111,Needed to check n7k alternate module and i used cisco documentation data and i used circuit to analyse and draft an email along with required details to share with customer
+2026-04-27,Karthik Manjunath,Bank Of America,Admin tasks/Emails/Summaries,Circuit,10,8,2,0.2,"Used Circuit to quickly draft and refine professional email responses.
+This streamlined my communication and saved time on administrative tasks."
+2026-04-28,Karthik Manjunath,Bank Of America,Problem Management,TAC Co-pilot,240,220,20,0.08333333333333333,"Used TAC Co-pilot to summarize case notes and review the status of my service requests.
+This helped me quickly identify the necessary next steps and follow-up actions."
+2026-05-04,Karthik Manjunath,Bank Of America,HTE recommendations/Training,Circuit,120,100,20,0.16666666666666666,"Used Circuit to brainstorm VPC concepts for the upcoming Data Center training session.
+This helped me structure the training content more efficiently and prepare for the presentation."
+2026-05-07,Sagar Khanna,PLDT,Admin tasks/Emails/Summaries,TAC Co-pilot,15,13,2,0.13,Use Tac copilot to summarize the SR on which i was not working and customer pinged me to update them for Next action plan.
+2026-05-12,Sagar Khanna,Macquarie,Admin tasks/Emails/Summaries,TAC Co-pilot,30,25,5,0.16,Used Tac Co-pilot before SR review call with the customer to check the progress on the cases.
+2026-05-18,Sagar Khanna,Macquarie,Admin tasks/Emails/Summaries,TAC Co-pilot,20,18,2,0.1,Used Copilot to analyse the issue report by the customer last year as in new case they referred it.
+2026-05-19,Sagar Khanna,,Admin tasks/Emails/Summaries,Circuit,45,30,15,0.33,Used Circuit for performance & development Reflections
+2026-05-03,Aseem Chaturvedi,Cognizant/PespiCo,Sentiment Analysis and BU escalations,TAC Copilot,150,140,10,6.67,Used TAC Copilot for TAC  BU escalations 
+2026-05-03,Aseem Chaturvedi,Cognizant/PespiCo,Updating daily Case Summaries,TAC Copilot,145,135,10,6.9,Used TAC Copilot to update daily case summaries 
+2026-05-03,Aseem Chaturvedi,Cognizant/PespiCo,Issue summarise,TAC Copilot Chat,155,144,11,7.1,Used TAC Copilot Chat to summarize  history 
+2026-05-03,Aseem Chaturvedi,Cognizant/PespiCo,RCA Generation for multiple cases,TAC Copilot,170,158,12,7.06,Used TAC Copilot to generate RCA content for multiple cases
+2026-05-03,Aseem Chaturvedi,Cognizant/PespiCo,Prompt Engineering,Circuit,140,130,10,7.14,Used TAC Copilot for prompt engineering to  AI prompts 
+2026-05-03,Aseem Chaturvedi,Cognizant/PespiCo,Case Closure checks,TAC Copilot,150,139,11,7.33,Used TAC Copilot to validate case closure  by checking notes completeness
+2026-05-03,Aseem Chaturvedi,Cognizant/PespiCo,Emails and Issue discussions,Circuit,150,140,10,6.67,"Used Circuit for email drafting and issue discussions, helping summarize technical threads."
+2026-05-10,Aseem Chaturvedi,Cognizant/PespiCo,Pattern analysis,SPOT / Circuit,160,149,11,6.88,Used Circuit for pattern analysis across recurring issues to AP failure  identify trends vs site .
+2026-05-10,Aseem Chaturvedi,NSE,Problem management for PTP issue,SPOT / Circuit,170,158,12,7.06,Used Circuit for problem management activities on NSE PTP issues
+2026-05-10,Aseem Chaturvedi,Cognizant/PespiCo,Executive summaries,Circuit,145,135,10,6.9,Used Circuit to generate executive summaries for Sameer Mishra's TAC interlock calls  leadership updates.
+2026-05-10,Aseem Chaturvedi,Cognizant,AP failures and location breakdown,SPOT / Circuit,150,139,11,7.33,Used Circuit to analyze AP failures and produce location-wise breakdowns for faster triage and communication.
+2026-05-03,Aseem Chaturvedi,Cognizant/PespiCo,Minutes of meetings,Circuit,135,126,9,6.67,Used Circuit to generate minutes of meetings 
+2026-05-03,Aseem Chaturvedi,Cognizant/PespiCo,Training material creation,SPOT / Circuit,150,140,10,6.67,Used Circuit to create training material for AI Office hours 
+2026-05-03,Aseem Chaturvedi,Cognizant/PespiCo,Sentiment analysis,TAC Co-pilot,145,135,10,6.9,Used Circuit for sentiment analysis of customer for AHA requests 
+2026-05-10,Aseem Chaturvedi,Cognizant/PespiCo,SDWAN upgrades and vulnerability checks,AI Assisted Software / Referral Tool,160,149,11,6.88,Used Referral Tool to review SDWAN PSIRT 
+2026-05-17,Aseem Chaturvedi,Cognizant/PespiCo,MOR and case review metadata validation,TAC Co-pilot,170,158,12,7.06,Used GenAI Scrubber Tool to review MOR 
+2026-05-10,Aseem Chaturvedi,Cognizant,Defect analysis for VRRP default timer mismatch,CSONE Generic AI Interface,165,153,12,7.27, VRRP default timer defect where GUI showed 1000ms but preview and pushed configuration showed 100ms.
+2026-05-10,Aseem Chaturvedi,Cognizant/PespiCo,Network topology diagram generation,Network Diagram Generator,150,139,11,7.33,"Used Network Diagram Generator to automatically create topology diagrams from structured input for SD-WAN, data center, and hybrid environments."
+2026-05-03,Aseem Chaturvedi,Cognizant,Maintenance window tracking and outcome extraction,Maintenance Window Tracker,155,144,11,7.1,Used Maintenance Window Tracker.
+2026-05-21,Shabreen Naaz,Rio Tinto,Technical Execution/Research,Circuit,60,40,20,0.33,Used Circuit to analyze packet captures 
+2026-05-21,Shabreen Naaz,CitiBank,Technical Execution/Research,Circuit,15,5,10,0.66,Used Circuit to brainstorm SDWAN authentication concepts
+,Kapil Mehta,Rakuten,Admin tasks/Emails/Summaries,Circuit,10,15,-5,-0.5,"Team space checkin - used prompt library , and outlook calender details, reviwing edit took time"
+,Kapil Mehta,Rakuten,HTE recommendations/Training,Circuit,20,30,-10,-0.5,"Used Generate media section to create a picture / grpahics to explain the issue, correcting / reitreating of images took time"
+,Kapil Mehta,Rakuten,HTE recommendations/Training,TAC Co-pilot,30,15,15,0.5,Used Tac Co-pilot to explain the cdet code diff instead of asking/ waiting for BU to respond
+,Kapil Mehta,Cisco,Admin tasks/Emails/Summaries,Circuit,240,180,60,0.25,used to write up an innovation disclosure aligning with the guidelines of CPOL.
+2026-05-27,Shabreen Naaz,CitiBank,Problem Management,TAC Co-pilot,60,40,20,0.3333333333333333,Used TAC Co-Pilot to generate RCA
+2026-06-08,Sagar Khanna,PLDT,Technical Execution/Research,Circuit,30,20,10,0.3333333333333333,Used Circuit to get the info about a log message and possible impact because of that 
+2026-06-08,Anand G,HCL,Technical Execution/Research,TAC Co-pilot,45,30,15,0.3333333333333333,Used TAC Co-Pilot to analyse the case for timestamp
+2026-06-08,Anand G,HCL,Admin tasks/Emails/Summaries,Circuit,40,25,15,0.375,Worked for email summary for an escalated case
+2026-06-09,Anand G,HCL,Technical Execution/Research,Circuit,60,45,15,0.25,Used for TZ Article for HCL for BU recommendations
+2026-06-09,Anand G,HCL,Technical Execution/Research,Circuit,40,30,10,0.25,Used for TZ Article for HCL for RADKIt Best Practice
+2026-06-10,Anand G,AMEX,HTE recommendations/Training,Circuit,50,70,-20,-0.4,"Generated a slide where everytime the result came with some or other error, tried multiple times and finally ended up with manual creation itself."
+2026-06-10,Anand G,AMEX,Problem Management,TAC Co-pilot,120,90,30,0.25,Used for data categorization for Nexus technologies
+2026-06-10,Anand G,HCL,Admin tasks/Emails/Summaries,Circuit,40,25,15,0.375,Used Co-Pilot for various admin summary purposes
+2026-06-11,Anand G,AMEX,Problem Management,TAC Co-pilot,120,80,40,0.3333333333333333,Used Copilot next day also for other technologies
+2026-06-12,Anand G,HCL,Admin tasks/Emails/Summaries,Circuit,30,20,10,0.3333333333333333,Worked for customer email summary for an outage case
+2026-06-15,Anand G,HCL,Technical Execution/Research,TAC Co-pilot,40,20,20,0.5,Used in SR for getting timestamp information
+2026-06-16,Anand G,HCL,Problem Management,TAC Co-pilot,50,30,20,0.4,Used for my QBR prep works
+2026-06-17,Anand G,HCL,Admin tasks/Emails/Summaries,Circuit,30,15,15,0.5,Used for my critical cases
+2026-06-18,Anand G,AMEX,Problem Management,TAC Co-pilot,90,65,25,0.2777777777777778,for QBR Prep
+2026-06-18,Anand G,AMEX,Problem Management,Circuit,40,35,5,0.125,for QBR Prep - Image Generation for certain graphs/charts
+2026-06-19,Anand G,HCL,Admin tasks/Emails/Summaries,Circuit,40,25,15,0.375,Used for drafting the sequence of events for escalated case
+2026-06-19,Nilesh Thombre,PLDT,Technical Execution/Research,TAC Co-pilot,40,1,39,0.975,TEST
